@@ -7,7 +7,7 @@ This project implements a production oriented machine learning system that predi
 2. The expected revenue conditional on conversion
 
 The system is designed with reproducibility, interpretability, and deployment considerations in mind.
-
+`
 ## Business Problem
 Service based businesses (HVAC, plumbing, electrical) must prioritize leads under time and capacity constraints. Accurate conversion and revenue predictions enable:
 - Intelligent lead routing
